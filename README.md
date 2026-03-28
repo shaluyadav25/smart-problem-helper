@@ -48,7 +48,7 @@ This project is designed to demonstrate problem-solving skills and basic AI logi
 ---
 
 ## 👩‍💻 Author
-- Your Name
+- Shalu yadav
 
 ---
 
